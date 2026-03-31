@@ -1,7 +1,19 @@
-# omer-s-portfoli
 <!DOCTYPE html>
 <html lang="sr">
 <head>
+  <title>Omer Drazanin – Portfolio</title>
+<meta name="description" content="Portfolio Omera Drazanina – web sajt sa projektima, radovima i kontakt informacijama.">
+<meta name="keywords" content="Omer Drazanin, portfolio, web sajt, projekti, kontakt">
+<meta name="author" content="Omer Drazanin">
+<head>
+  <meta charset="UTF-8">
+  <title>Omer Drazanin – Portfolio</title>
+  <meta name="description" content="Portfolio Omera Drazanina – web sajt sa projektima, radovima i kontakt informacijama.">
+  <meta name="keywords" content="Omer Drazanin, portfolio, web sajt, projekti, kontakt">
+  <meta name="author" content="Omer Drazanin">
+
+  <!-- Google verifikacija -->
+  <meta name="google-site-verification" content="xxxxxxxxxxxxxxxxxxxx" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Omer Dražanin — Portfolio</title>
